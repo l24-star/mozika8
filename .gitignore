@@ -1,0 +1,33 @@
+# .NET build output
+**/bin/
+**/obj/
+desktop-windows/publish/
+*.user
+
+# Android build output
+android-native/.gradle/
+android-native/build/
+android-native/app/build/
+android-native/local.properties
+
+# Android signing secrets — never commit
+android-native/keystore/
+android-native/keystore.properties
+*.jks
+*.keystore
+
+# Xcode / macOS noise
+ios-native/build/
+ios-native/*.xcodeproj/xcuserdata/
+ios-native/**/xcuserdata/
+.DS_Store
+
+# editor / os noise
+.idea/
+.vscode/
+Thumbs.db
+*.log
+
+# local test artifacts
+test-output/
+*.tmp
